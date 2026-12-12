@@ -1,4 +1,4 @@
-"""Neon Snake — a 2D .NTA game written in Python.
+"""Neon Snake - a 2D .NTA game written in Python.
 
 Classic snake, drawn in neon. Steer a glowing serpent around a dark grid,
 eat the pulsing orbs, and never touch a wall or your own tail. Every orb
@@ -22,7 +22,7 @@ import math
 import os
 import random
 
-# ─── NTA ABI event types (mirror nta/include/nta.h) ───────────────────
+# --- NTA ABI event types (mirror nta/include/nta.h) -------------------
 EV_KEY_DOWN = 0
 EV_KEY_UP = 1
 EV_AXIS = 2
@@ -45,7 +45,7 @@ SC_W = 26
 SC_S = 22
 SC_R = 21
 
-# ─── GL constants ─────────────────────────────────────────────────────
+# --- GL constants -----------------------------------------------------
 GL_QUADS = 0x0007
 GL_COLOR_BUFFER_BIT = 0x4000
 GL_DEPTH_BUFFER_BIT = 0x0100
@@ -95,7 +95,7 @@ def _load_gl():
     return _gl
 
 
-# ─── board ────────────────────────────────────────────────────────────
+# --- board ------------------------------------------------------------
 COLS = 28
 ROWS = 20
 STEP_START = 0.135          # seconds per move at score 0
@@ -188,7 +188,7 @@ def _place_food():
     _state["food"] = random.choice(free) if free else (-1, -1)
 
 
-# ─── ABI callbacks ────────────────────────────────────────────────────
+# --- ABI callbacks ----------------------------------------------------
 def nta_init(width, height, game_root, fps, flags):
     _reset(keep_high=False)
     random.seed(0x5EA5E)
@@ -279,7 +279,7 @@ def nta_render(w, h, gl_major):
     board_w = 1.72
     board_h = board_w * ROWS / COLS
     sx = (h / w) if w > h else 1.0
-    sy = (w / h) if w > h else 1.0
+    sy = (w / h) if h > w else 1.0
 
     def v(x, y):
         gl["Vertex2f"](x * sx, y * sy)
@@ -375,7 +375,7 @@ def nta_render(w, h, gl_major):
     gl["Disable"](GL_BLEND)
 
 
-# ─── 7-segment digits (no font dependency) ────────────────────────────
+# --- 7-segment digits (no font dependency) ----------------------------
 _DIGITS = (0x3F, 0x06, 0x5B, 0x4F, 0x66, 0x6D, 0x7D, 0x07, 0x7F, 0x6F)
 
 
@@ -414,7 +414,7 @@ def _draw_number(gl, v, value, x, y, hgt, thick, rgb):
     gl["End"]()
 
 
-# ─── input ────────────────────────────────────────────────────────────
+# --- input ------------------------------------------------------------
 def nta_event(etype, a, b, value):
     s = _state
     if etype == EV_QUIT:
