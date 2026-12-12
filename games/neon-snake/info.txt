@@ -1,0 +1,26 @@
+id: neon-snake
+title: Neon Snake
+version: 1.0.0
+price: Free
+engine: python
+entry: main.py
+package: neon-snake.nta
+author: NexTAura
+released: 2026-12-12
+
+description:
+Classic snake, drawn in neon. Steer a glowing serpent around a dark grid,
+eat the pulsing orbs, and never touch a wall or your own tail. Every orb
+makes you longer and a little faster. Your best score is written to disk
+and survives a reboot.
+
+controls:
+  ARROWS / WASD     steer
+  SPACE             start, or pause while playing
+  R                 restart after a game over
+  ESC / BACKSPACE   quit
+
+notes:
+Runs on the NovOS Python engine at /usr/lib/nta/engines/python.so, so the
+package carries only main.py. High scores are stored in
+~/.local/share/novos/saves/neon-snake.json.
