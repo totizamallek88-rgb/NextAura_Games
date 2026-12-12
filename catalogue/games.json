@@ -1,3 +1,18 @@
 {
-  "games": []
+  "games": [
+    {
+      "id": "neon-snake",
+      "title": "Neon Snake",
+      "exec": "ntarun /usr/share/novos/data/games/neon-snake/neon-snake.nta 60",
+      "installed": false,
+      "cover": "",
+      "hero": "",
+      "price": "Free",
+      "playtimeMins": 0,
+      "favorite": false,
+      "accentR": 30,
+      "accentG": 220,
+      "accentB": 180
+    }
+  ]
 }
