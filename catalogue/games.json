@@ -10,9 +10,7 @@
       "price": "Free",
       "playtimeMins": 0,
       "favorite": false,
-      "accentR": 30,
-      "accentG": 220,
-      "accentB": 180
+      "sizeBytes": 5390
     }
   ]
 }
