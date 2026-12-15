@@ -1,0 +1,28 @@
+id: survivor-arena
+title: Survivor Arena
+version: 1.0.0
+price: Free
+engine: python
+entry: nta_adapter.py
+package: survivor-arena.nta
+author: NexTAura
+released: 2026-12-15
+
+description:
+A top-down survival arena. Move, let your weapon auto-fire at the nearest
+enemy, and collect XP gems to level up. Every level offers three upgrades to
+stack into a build, waves ramp up, and a boss arrives every third wave.
+Survive as long as you can.
+
+controls:
+  WASD / ARROWS     move
+  auto-fire         aims and shoots on its own
+  1 / 2 / 3         pick an upgrade on level up
+  P                 pause / resume
+  R                 restart after game over
+  ESC               pause menu (resume or exit)
+
+notes:
+Runs on the NovOS Python engine at /usr/lib/nta/engines/python.so with pygame
+provided by the OS. High scores are stored in
+~/.local/share/novos/saves/survivor-arena.json.
