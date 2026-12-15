@@ -11,6 +11,18 @@
       "playtimeMins": 0,
       "favorite": false,
       "sizeBytes": 5390
+    },
+    {
+      "id": "survivor-arena",
+      "title": "Survivor Arena",
+      "exec": "ntarun /usr/share/novos/data/games/survivor-arena/survivor-arena.nta 60",
+      "installed": false,
+      "cover": "",
+      "hero": "",
+      "price": "Free",
+      "playtimeMins": 0,
+      "favorite": false,
+      "sizeBytes": 134912
     }
   ]
 }
