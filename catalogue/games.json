@@ -23,6 +23,18 @@
       "playtimeMins": 0,
       "favorite": false,
       "sizeBytes": 134912
+    },
+    {
+      "id": "minicraft-legacy",
+      "title": "Minicraft Legacy",
+      "exec": "ntarun /usr/share/novos/games/minicraft-legacy/minicraft-legacy.nta 60",
+      "installed": false,
+      "cover": "",
+      "hero": "",
+      "price": "Free",
+      "playtimeMins": 0,
+      "favorite": false,
+      "sizeBytes": 93313
     }
   ]
 }
